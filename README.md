@@ -81,8 +81,3 @@ Necmettin Erbakan University
 ## Disclaimer
 
 This repository was prepared for academic and educational purposes. The original minidrone model and project structure belong to the baseline open-source project. The contribution of this repository is focused on controller modification, adaptation, simulation and comparison.
-
-## Author
-
-Zehra Yağmur Soylu  
-Aircraft Engineering
